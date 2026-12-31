@@ -4,5 +4,12 @@
       "path": "/api/bot",
       "schedule": "17 9 * * *"
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "main": true,
+      "*": false,
+      "**": false
+    }
+  }
 }
